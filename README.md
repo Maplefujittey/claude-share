@@ -133,3 +133,14 @@ Retry-After: 6
 X-RateLimit-Limit: 10
 X-RateLimit-Remaining: 0
 ```
+
+
+## ✨ Features
+
+- 🔌 **Plug-and-play** — drop into any Spring Boot project
+- 🚀 **High performance** — sub-millisecond P99 under load
+- 🔒 **Secure by default** — HTTPS, CSRF, input validation
+- 📦 **Production-ready** — metrics, tracing, health checks built in
+- 🧩 **Extensible** — plugin system with 20+ community plugins
+- 🌐 **Multi-tenant** — one instance, many tenants (isolated)
+- 🤝 **Friendly API** — RESTful + OpenAPI spec out of the box
